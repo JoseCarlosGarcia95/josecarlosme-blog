@@ -1,0 +1,113 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  limit?: number;
+  showAll?: boolean;
+}
+
+const { limit, showAll = false } = Astro.props;
+
+let posts = await getCollection('writing', ({ data }) => !data.draft);
+posts = posts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+if (limit && !showAll) {
+  posts = posts.slice(0, limit);
+}
+---
+
+<ul class="writing-list">
+  {posts.map((post, i) => (
+    <li class="writing-item" style={`--delay: ${i * 0.08}s`}>
+      <a href={`/writing/${post.slug}/`} class="writing-link">
+        <div class="writing-row">
+          <span class="writing-title display">{post.data.title}</span>
+          <span class="writing-date meta-label accent">
+            {post.data.date.toLocaleDateString('es-ES', { year: 'numeric', month: 'short' })}
+          </span>
+        </div>
+        {post.data.description && (
+          <p class="writing-desc serif-italic">{post.data.description}</p>
+        )}
+        <div class="writing-meta">
+          <span class="meta-label">{post.data.category}</span>
+        </div>
+        <span class="writing-underline"></span>
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+.writing-list {
+  list-style: none;
+}
+
+.writing-item {
+  border-bottom: 1px solid var(--border);
+}
+
+.writing-link {
+  display: block;
+  padding: 24px 0;
+  position: relative;
+}
+
+.writing-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.writing-title {
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.writing-date {
+  font-size: 11px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.writing-desc {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 80%;
+}
+
+.writing-meta {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+}
+
+.writing-underline {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+.writing-link:hover .writing-title {
+  transform: translateX(4px);
+}
+
+.writing-link:hover .writing-underline {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .writing-desc {
+    max-width: 100%;
+  }
+}
+</style>

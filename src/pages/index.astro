@@ -2,9 +2,54 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import ProjectList from '../components/ProjectList.astro';
+import WritingList from '../components/WritingList.astro';
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('writing', ({ data }) => !data.draft);
+const count = posts.length;
 ---
 
 <Base>
   <Hero />
   <ProjectList />
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="meta-label accent">Writing</span>
+        <h2 class="display section-heading">Latest writing<span class="accent">.</span></h2>
+      </div>
+      <WritingList limit={3} />
+      <a href="/writing" class="see-all meta-label">All writing →</a>
+    </div>
+  </section>
 </Base>
+
+<style>
+.section-header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--text);
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-heading {
+  font-size: clamp(28px, 6vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.see-all {
+  display: inline-block;
+  margin-top: 32px;
+  font-size: 12px;
+  border-top: 1px solid var(--text);
+  padding-top: 12px;
+  transition: color 0.2s ease;
+}
+
+.see-all:hover {
+  color: var(--accent);
+}
+</style>
