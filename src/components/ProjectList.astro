@@ -1,0 +1,129 @@
+---
+import { PROJECTS } from '../consts';
+---
+
+<section id="work" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="meta-label accent">Selected Work / 2020—2026</span>
+    </div>
+
+    <ul class="project-list">
+      {PROJECTS.map((project, i) => (
+        <li class="project-item" style={`--delay: ${i * 0.1}s`}>
+          <a href={project.url} target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-row">
+              <div class="project-left">
+                <span class="project-name display">{project.name}</span>
+                <span class="project-tags">
+                  {project.tags.map(tag => (
+                    <span class={`tag ${tag === 'Live' ? 'tag-live' : i % 2 === 0 ? 'tag-filled' : 'tag-outline'}`}>{tag}</span>
+                  ))}
+                </span>
+              </div>
+              <span class="project-year meta-label">{project.year}</span>
+            </div>
+            <p class="project-desc serif-italic">{project.description}</p>
+            <span class="project-underline"></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+.section-header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--text);
+  margin-bottom: 32px;
+}
+
+.project-list {
+  list-style: none;
+}
+
+.project-item {
+  border-bottom: 1px solid var(--border);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.project-item:hover {
+  border-bottom-color: var(--text);
+}
+
+.project-link {
+  display: block;
+  padding: 28px 0;
+  position: relative;
+}
+
+.project-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.project-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-name {
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.project-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.project-year {
+  font-size: 11px;
+  color: var(--text-meta);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.project-desc {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  max-width: 80%;
+}
+
+.project-underline {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+.project-link:hover .project-name {
+  transform: translateX(4px);
+}
+
+.project-link:hover .project-underline {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .project-desc {
+    max-width: 100%;
+  }
+  .project-name {
+    font-size: 22px;
+  }
+}
+</style>
