@@ -1,0 +1,186 @@
+---
+import { SITE } from '../consts';
+import { getCollection } from 'astro:content';
+---
+
+<section class="hero">
+  <div class="container hero-grid">
+    <!-- Left: identity -->
+    <div class="hero-left">
+      <div class="hero-now meta-label accent">№ 001 / Now</div>
+      <h1 class="hero-name display">
+        <span class="hero-word" data-word="JOSÉ">JOSÉ</span>
+        <span class="hero-word" data-word="CARLOS">CARLOS</span>
+        <span class="hero-surname serif-italic">García<span class="hero-dot accent">.</span></span>
+      </h1>
+      <p class="hero-bio serif-italic">
+        Matemático. Construyo infraestructura de IA en Rust. Cofundador de Valendra, creador de QDivZero y Averroes.
+      </p>
+    </div>
+
+    <!-- Right: latest -->
+    <div class="hero-right">
+      <div class="hero-latest-label meta-label">Latest</div>
+      <div class="hero-latest-items">
+        <a href="/writing" class="latest-item">
+          <span class="latest-title display">Averroes: workspace de IA en Rust y GPUI</span>
+          <span class="latest-date meta-label accent">Sep 2026</span>
+        </a>
+        <a href="/writing" class="latest-item">
+          <span class="latest-title display">Qwen3-Omni full-duplex en vLLM</span>
+          <span class="latest-date meta-label">Ago 2026</span>
+        </a>
+      </div>
+      <a href="/writing" class="latest-all meta-label">See all writing →</a>
+    </div>
+  </div>
+
+  <div class="container hero-footer">
+    <span class="meta-label">{SITE.location}</span>
+    <span class="meta-label"><span class="accent blink">●</span> Available</span>
+    <span class="meta-label">2026</span>
+  </div>
+</section>
+
+<style>
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 0;
+  flex: 1;
+  align-items: center;
+  border-left: 1px solid var(--text);
+  border-right: 1px solid var(--text);
+}
+
+.hero-left {
+  padding: 48px 32px;
+  border-right: 1px solid var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-now {
+  font-size: 11px;
+}
+
+.hero-name {
+  font-size: clamp(40px, 8vw, 80px);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+}
+
+.hero-word {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.hero-surname {
+  display: block;
+  font-size: clamp(40px, 8vw, 80px);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  margin-top: 4px;
+}
+
+.hero-dot {
+  font-style: normal;
+}
+
+.hero-bio {
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  max-width: 90%;
+}
+
+/* Right column */
+.hero-right {
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-latest-label {
+  font-size: 11px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-latest-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.latest-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.2s ease;
+}
+
+.latest-item:hover {
+  transform: translateX(4px);
+}
+
+.latest-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.latest-date {
+  font-size: 10px;
+}
+
+.latest-all {
+  font-size: 11px;
+  border-top: 1px solid var(--text);
+  padding-top: 12px;
+  margin-top: 8px;
+}
+
+/* Hero footer */
+.hero-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid var(--text);
+  border-left: 1px solid var(--text);
+  border-right: 1px solid var(--text);
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    border-left: none;
+    border-right: none;
+  }
+  .hero-left {
+    border-right: none;
+    border-bottom: 1px solid var(--text);
+    padding: 32px 20px;
+  }
+  .hero-right {
+    padding: 32px 20px;
+  }
+  .hero-footer {
+    border-left: none;
+    border-right: none;
+  }
+}
+</style>
