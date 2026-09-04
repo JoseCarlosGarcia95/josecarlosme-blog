@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import ProjectList from '../components/ProjectList.astro';
 import WritingList from '../components/WritingList.astro';
+import About from '../components/About.astro';
 import { getCollection } from 'astro:content';
 
 const posts = await getCollection('writing', ({ data }) => !data.draft);
@@ -22,6 +23,7 @@ const count = posts.length;
       <a href="/writing" class="see-all meta-label">All writing →</a>
     </div>
   </section>
+  <About />
 </Base>
 
 <style>
