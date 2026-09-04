@@ -9,10 +9,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^4.16.0",
     "@astrojs/rss": "^4.0.0",
-    "@astrojs/sitemap": "^3.2.0",
+    "@astrojs/sitemap": "^3.2.1",
+    "@fontsource/instrument-serif": "^5.1.0",
     "@fontsource/space-grotesk": "^5.1.0",
-    "@fontsource/instrument-serif": "^5.1.0"
+    "astro": "^4.16.0"
   }
 }
