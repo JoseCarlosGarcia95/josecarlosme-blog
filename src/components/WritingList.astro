@@ -18,7 +18,7 @@ if (limit && !showAll) {
 
 <ul class="writing-list">
   {posts.map((post, i) => (
-    <li class="writing-item" style={`--delay: ${i * 0.08}s`}>
+    <li class="writing-item reveal" style={`--delay: ${i * 0.08}s`}>
       <a href={`/writing/${post.slug}/`} class="writing-link">
         <div class="writing-row">
           <span class="writing-title display">{post.data.title}</span>
