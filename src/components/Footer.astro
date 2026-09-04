@@ -1,0 +1,17 @@
+---
+import { SITE, SOCIALS } from '../consts';
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container">
+    <p>© {year} {SITE.author} · Built with Astro</p>
+  </div>
+</footer>
+
+<style>
+.footer {
+  border-top: 2px solid var(--text);
+  padding: 32px 0;
+}
+</style>
