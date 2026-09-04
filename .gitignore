@@ -1,1 +1,7 @@
-_gen
+dist/
+node_modules/
+.astro/
+.superpowers/
+.hugo-backup/
+.DS_Store
+*.log
