@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Interior.astro';
+import { Content } from '../components/biography.md';
+import { SITE, SOCIALS } from '../consts';
+---
+
+<Base
+  view="bio"
+  heading="Sobre mí"
+  subtitle="Jerez de la Frontera"
+  title="Sobre mí — José Carlos García"
+  description="José Carlos García Ortega, matemático y cofundador de Valendra. De Kekomundo a la consultoría cloud, el desarrollo de software, los datos y la IA."
+>
+  <div class="layout">
+    <div>
+      <article>
+        <p>
+          Me llamo José Carlos García Ortega. Soy matemático, vivo en Jerez de la Frontera y escribo
+          software. Si has llegado aquí desde Kekomundo, seguramente te suene más la calavera de
+          NovoFatum que mi nombre.
+        </p>
+        <p>
+          Estudié Matemáticas en la Universidad de Cádiz. En tercero empecé a trabajar como desarrollador
+          y acabé también administrando máquinas Linux. En casa hacía más o menos lo mismo: para alojar
+          este blog y <a href="/writing/aprendiendo-matematicas-tungsteno-1/">Tungsteno</a> llegué a
+          montar <a href="/writing/mi-nueva-infraestructura/">un clúster de Kubernetes en cuatro VPS</a>.
+        </p>
+        <p>
+          Con Marta Barea cofundé <a href="https://valendra.tech">Valendra</a>. Allí seguimos haciendo
+          algo que me gusta desde que empecé a programar: entender qué pasa desde que alguien pulsa
+          un botón hasta que el servidor le devuelve una respuesta.
+        </p>
+        <p>
+          Por ejemplo, si una aplicación tarda diez segundos en responder, lo mismo hay que tocar
+          tres líneas de código que revisar una consulta que recorre media base de datos. Y a veces
+          la aplicación va estupendamente, pero la factura de la nube se ha disparado.
+        </p>
+        <p>
+          En Valendra desarrollamos software, hacemos consultoría cloud y DevOps, y nos encargamos
+          del alojamiento y el mantenimiento de las aplicaciones. También trabajamos en ingeniería
+          de datos e inteligencia artificial. A menudo todo eso forma parte del mismo proyecto.
+        </p>
+        <p>
+          En <a href="https://qdiv0.com">QDivZero</a> me ocupo de cómo desplegar modelos de IA y
+          con <a href="https://github.com/valendra-tech/averroes">Averroes</a> estoy construyendo en Rust
+          una aplicación para usarlos en local.
+        </p>
+        <p>
+          También grabo <a href="https://open.spotify.com/show/0344fhFMiW4YygPloZia4y">Más Humanos</a>{' '}
+          con Fredi Fernández.
+        </p>
+        <hr />
+        <small>
+          Archivo personal · <time datetime="2020-10-09">9 de octubre de 2020</time>
+        </small>
+        <h2>Así me presentaba a los 25</h2>
+        <Content />
+      </article>
+    </div>
+    <aside>
+      <div id="portrait">
+        <img src="/img/me.jpg" alt="José Carlos García" />
+        <h2>José Carlos García Ortega</h2>
+        <p>Jerez de la Frontera · Cádiz</p>
+        {SOCIALS.filter(({ label }) => label !== 'GitHub').map(({ label, url }) => (
+          <a href={url} rel="me">{label} ↗</a>
+        ))}
+        <a href={`mailto:${SITE.email}`}>{SITE.email} ↗</a>
+        <hr />
+        <section id="activity" aria-label="Actividad pública de GitHub">
+          <a href="https://github.com/JoseCarlosGarcia95">@JoseCarlosGarcia95 ↗</a>
+          <div id="commits" aria-live="polite"></div>
+          <div id="languages"></div>
+        </section>
+      </div>
+      <div id="papers">
+        <a href="https://github.com/JoseCarlosGarcia95/TFG2018">TFG · Universidad de Cádiz ↗</a>
+        <a href="https://github.com/JoseCarlosGarcia95/TFG2018/blob/HEAD/biblio.bib">
+          Bibliografía (.bib) ↗
+        </a>
+      </div>
+    </aside>
+  </div>
+  <script>
+    import '../scripts/activity.js';
+  </script>
+</Base>

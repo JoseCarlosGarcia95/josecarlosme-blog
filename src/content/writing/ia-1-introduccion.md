@@ -14,7 +14,7 @@ En estas entradas voy a tratar de introducir de manera intuitiva los conceptos b
 
 En este artículo tratamos uno de los modelos más básicos, la regresión lineal.
 
-![](https://images.unsplash.com/photo-1546188994-07c34f6e5e1b?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=2000&fit=max&ixid=eyJhcHBfaWQiOjExNzczfQ)
+![](/img/posts/ia/foto-1.jpg)
 <small>Photo by <a href="https://unsplash.com/@drew_beamer?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Drew Beamer</a> / <a href="https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Unsplash</a></small>
 
 # Predicciones básicas
@@ -38,25 +38,19 @@ Anotamos en una tabla los valores que hemos observado:
 
 Un primer acercamiento que podemos hacer es **dibujar una nube de puntos** donde el eje de las X corresponda al número medio de habitaciones, y el eje de las Y corresponda al precio medio de la vivienda.
 
-![](/blog/content/images/2020/09/dataset-scatter-3.png)
+![Precio y número medio de habitaciones de las diez viviendas](/img/posts/ia/datos.svg)
 
 Una primera opción para resumir estos datos, es **dibujar una recta que pase cerca de todos los datos**, pero, ¿Cómo podemos hacerlo? ¿Podemos tantear la solución?
 
-<figure>
-  <div>
-    <div>
-      <div><img src="/blog/content/images/2020/09/dataset-scatter-1-1.png" width="640" height="480"/></div>
-      <div><img src="/blog/content/images/2020/09/dataset-scatter-2-1.png" width="640" height="480"/></div>
-      <div><img src="/blog/content/images/2020/09/dataset-scatter-3-1.png" width="640" height="480"/></div>
-    </div>
-  </div>
-</figure>
+![Primer tanteo con una recta horizontal](/img/posts/ia/tanteo-1.svg)
+![Segundo tanteo con pendiente 6](/img/posts/ia/tanteo-2.svg)
+![Tercer tanteo con pendiente 16](/img/posts/ia/tanteo-3.svg)
 
 Parece que **tratar de solucionar este problema por tanteo, no es factible**, tratemos de buscar una solución aplicando las matemáticas.
 
 ## Recta de regresión lineal
 Queremos calcular una recta que minimice los errores entre todos los puntos
-![dataset-scatter-error-1](/blog/content/images/2020/09/dataset-scatter-error-1.png)
+![Distancia vertical desde cada observación hasta la recta](/img/posts/ia/errores.svg)
 
 Si calculamos la media de estos errores y los elevamos al cuadrado, obtenemos lo que se denomina **error cuadrático medio**, y la recta que cumple esta propiedad se denomina **recta de regresión lineal**.
 
@@ -65,7 +59,10 @@ Si calculamos la media de estos errores y los elevamos al cuadrado, obtenemos lo
 Si $X$ es la matriz de variables con una columna de $1$ en la primera columna, e $Y$ son los datos que tenemos y queremos predecir. Si observamos el caso de las viviendas en Boston, la matrix $X$ tendría dos columnas, una sólo con 1, y otra con la media de número de habitaciones, por otro lado, la $Y$ serían los precios de las viviendas.
 
 Entonces, el hiperplano $Y_e=\beta X$ (O recta en $\mathbb{R}^2$) tiene las siguientes componentes:
-$$ \beta = (X^T X)^{-1} X^T Y $$
+
+$$
+\beta = (X^T X)^{-1} X^T Y
+$$
 
 Dado que la primera columna de $X$ está compuesta por 1, el hiperplano vendrá definido por:
 $$
@@ -80,39 +77,43 @@ Nuestra matrices $X$ e $Y$, vienen definidas de la siguiente forma:
 
 $$
     X=\left(\begin{matrix}
-1 & 6.575 \\\
-1 & 6.421 \\\
-1 & 7.185 \\\
-1 & 6.998 \\\
-1 & 7.147 \\\
-1 & 6.43 \\\
-1 & 6.012 \\\
-1 & 6.172 \\\
-1 & 5.631 \\\
+1 & 6.575 \\
+1 & 6.421 \\
+1 & 7.185 \\
+1 & 6.998 \\
+1 & 7.147 \\
+1 & 6.43 \\
+1 & 6.012 \\
+1 & 6.172 \\
+1 & 5.631 \\
 1 & 6.004
     \end{matrix}\right), Y=\left(\begin{matrix}
-24.0 \\\
-21.6 \\\
-34.7 \\\
-33.4 \\\
-36.2 \\\
-28.7 \\\
-22.9 \\\
-27.1 \\\
-16.5 \\\
+24.0 \\
+21.6 \\
+34.7 \\
+33.4 \\
+36.2 \\
+28.7 \\
+22.9 \\
+27.1 \\
+16.5 \\
 18.9
  \end{matrix}\right)
 $$
 
 Por tanto,
-$$\beta=(-49.98256497,  11.82850406)$$
+
+$$
+\beta=(-49.98256497,  11.82850406)
+$$
+
 De donde,
 $$
     y_e=x b_1 + b_0
 $$
 
 Podemos pintar la recta con los gráficos para ver como se ajusta la recta:
-![descarga](/blog/content/images/2020/04/descarga.png)
+![Recta de mínimos cuadrados ajustada a las diez observaciones](/img/posts/ia/regresion.svg)
 
 Supongamos ahora, que queremos calcular el precio estimado de una vivienda de 8 habitaciones, ahora simplemente deberíamos sustiuir en nuestra recta otros valores, y tendríamos:
 $$
@@ -121,7 +122,7 @@ $$
 
 Por lo cual, predecimos que valor de una vivienda de 8 habitaciones, tendrá un precio aproximadamente de 44k$
 
-![Colorful building corner](https://images.unsplash.com/photo-1451153378752-16ef2b36ad05?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=2000&fit=max&ixid=eyJhcHBfaWQiOjExNzczfQ)
+![Esquina de un edificio de colores](/img/posts/ia/foto-2.jpg)
 <small>Photo by <a href="https://unsplash.com/@hernanlucio?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Hernan Lucio</a> / <a href="https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Unsplash</a></small>
 
 ## Cálculo de recta de regresión lineal Python
@@ -148,7 +149,7 @@ Esta función nos puede servir para tantear el valor que tendrá una métrica en
 Por otro lado, tenemos la función [**deriv**](https://prometheus.io/docs/prometheus/latest/querying/functions/#deriv), que nos devuelve la pendiente de la recta de regresión lineal.
 
 Esta pendiente nos permite calcular la velocidad con la que se está moviendo nuestra serie temporal y hacia que dirección. Por ejemplo, si tenemos una métrica que cubre el porcentaje de disco duro libre, y hacemos su derivada en los últimos 30 minutos, y nos da un valor negativo, podremos saber que se están escribiendo ficheros en el disco, además, dado que la pendiente de la recta modela la velocidad de crecimiento (o decrecimiento) de nuestros datos, podremos sacar conclusiones de cuando pasará algo.
-![Speedcurve Performance Analytics](https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=2000&fit=max&ixid=eyJhcHBfaWQiOjExNzczfQ)
+![Panel de métricas de rendimiento](/img/posts/ia/foto-3.jpg)
 <small>Photo by <a href="https://unsplash.com/@lukechasser?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Luke Chesser</a> / <a href="https://unsplash.com/?utm_source=ghost&utm_medium=referral&utm_campaign=api-credit">Unsplash</a></small>
 
 # Fuente / Enlaces de interés
@@ -163,20 +164,7 @@ Esta pendiente nos permite calcular la velocidad con la que se está moviendo nu
 
 [https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_boston.html)
 
-<figure>
-	     <a href="https://prometheus.io/docs/prometheus/latest/querying/functions/">
-	       <div>
-	         <div>Query functions | Prometheus</div>
-	         <div>An open-source monitoring system with a dimensional data model, flexible query language, efficient time series database and modern alerting approach.</div>
-	         <div>
-	           <img src="https://prometheus.io/assets/favicons/android-chrome-192x192.png">
-	           <span>Prometheus</span>
-	           <span>Prometheus</span>
-	         </div>
-	       </div>
-	       <div><img src="https://prometheus.io/assets/prometheus_logo_grey.svg"></div>
-	     </a>
-</figure>
+[Funciones de consulta de Prometheus](https://prometheus.io/docs/prometheus/latest/querying/functions/)
 
 <iframe width="480" height="270" src="https://www.youtube.com/embed/k964_uNn3l0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

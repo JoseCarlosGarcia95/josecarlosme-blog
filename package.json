@@ -13,6 +13,9 @@
     "@astrojs/sitemap": "^3.2.1",
     "@fontsource/instrument-serif": "^5.1.0",
     "@fontsource/space-grotesk": "^5.1.0",
-    "astro": "^4.16.0"
+    "astro": "^4.16.0",
+    "katex": "^0.16.47",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0"
   }
 }

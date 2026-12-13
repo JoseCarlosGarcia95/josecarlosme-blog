@@ -1,104 +1,19 @@
 ---
-const navItems = [
-  { label: 'Work', href: '/#work' },
-  { label: 'Writing', href: '/writing' },
-  { label: 'About', href: '/#about' },
+const pages = [
+  ['/writing/', 'Blog'],
+  ['/proyectos/', 'Proyectos'],
+  ['/sobre-mi/', 'Sobre mí'],
 ];
 ---
 
-<header class="header">
-  <div class="container header-inner">
-    <a href="/" class="logo">
-      <span class="logo-text">JCG</span>
-      <span class="logo-sep">/</span>
-      <span class="logo-year">2026</span>
+<nav class="site-nav" aria-label="Principal">
+  <a href="/" class="logo" aria-label="José Carlos García, inicio">
+    jc<b>/</b>g
+  </a>
+  {pages.map(([href, label]) => (
+    <a href={href} aria-current={Astro.url.pathname.startsWith(href) ? 'page' : undefined}>
+      {label}
     </a>
-    <nav class="nav">
-      {navItems.map(item => (
-        <a href={item.href} class="nav-link">{item.label}</a>
-      ))}
-    </nav>
-  </div>
-</header>
-
-<style>
-.header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  background: var(--base);
-  border-bottom: 2px solid var(--text);
-}
-
-.header-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-top: 14px;
-  padding-bottom: 14px;
-}
-
-.logo {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  font-family: var(--font-display);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-}
-
-.logo-text { color: var(--text); }
-.logo-sep { color: var(--text-meta); }
-.logo-year { color: var(--text); }
-
-.nav {
-  display: flex;
-  gap: 28px;
-}
-
-.nav-link {
-  font-family: var(--font-display);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--text);
-  position: relative;
-  transition: color 0.2s ease;
-}
-
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: var(--accent);
-  transition: width 0.3s ease;
-}
-
-.nav-link:hover {
-  color: var(--accent);
-}
-
-.nav-link:hover::after {
-  width: 100%;
-}
-
-@media (max-width: 768px) {
-  .nav {
-    gap: 18px;
-  }
-  .nav-link {
-    font-size: 10px;
-  }
-  .logo-year {
-    display: none;
-  }
-}
-</style>
+  ))}
+  <a href="https://github.com/JoseCarlosGarcia95">GitHub ↗</a>
+</nav>

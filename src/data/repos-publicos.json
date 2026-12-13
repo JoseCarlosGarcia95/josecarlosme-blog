@@ -1,0 +1,815 @@
+{
+  "date": "2026-12-13T07:56:42.815546+00:00",
+  "rows": [
+    {
+      "full_name": "JoseCarlosGarcia95/AnimacionPlanetasRungeKutta",
+      "description": "Trabajo del segundo año del grado de Matemáticas donde se representa la órbita de un planeta suando Pygame y Runge-Kutta",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2018-05-25T08:56:36Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/ApuntesIO",
+      "description": "Apuntes de programación lineal escritos en clase",
+      "language": "TeX",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2019-03-24T11:06:36Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/arduino-experiment",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2022-04-15T12:07:35Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/aws-easy-billing-report-exporter",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2023-08-18T12:25:04Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/aws-game",
+      "description": "An educational browser game experiment about AWS infrastructure",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-08-22T10:04:00Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/Banana.Core",
+      "description": "High level library for managing iOS' devices.",
+      "language": "C#",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2016-09-26T21:04:24Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/beamerfy",
+      "description": "Generate a beamer from LaTeX article/book using beamerfy",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-07-01T10:23:14Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/bloatware-remover",
+      "description": null,
+      "language": "Shell",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-09-08T10:18:11Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/checksecurity",
+      "description": "Searchsploit level generator",
+      "language": "Shell",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-04-08T19:59:11Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/cloudflare-stream-exporter",
+      "description": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2022-08-31T07:50:42Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/CodigosCriptografia",
+      "description": "Apuntes de clase de códigos y criptografía",
+      "language": "Mathematica",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:58:32Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/covid-api-datasource",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 2,
+      "pushed_at": "2020-03-26T17:55:34Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/Crypto-MRM",
+      "description": "Crypto MRM is a memory ram management that works with the GPU to keep keys privates.",
+      "language": "Cuda",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2016-10-13T22:00:18Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/CTF-SecAdmin2017",
+      "description": "CTF SecAdmin 2017",
+      "language": "TeX",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2017-11-26T22:23:54Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/CTFSECADMIN18-R3V3RS3",
+      "description": "Contrarreloj flag | Reverse engineering",
+      "language": "C",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-10-27T15:45:54Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/CVEBot",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 1,
+      "pushed_at": "2019-12-09T14:29:33Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/debian_flash_installer",
+      "description": "Debian Flash Installer",
+      "language": "Shell",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-08-14T18:26:10Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/DeviceExtractor",
+      "description": "Forensic tool for iOS that dump every criticial information from a device using a trusted computer.",
+      "language": "C#",
+      "stargazers_count": 11,
+      "forks_count": 4,
+      "pushed_at": "2016-12-26T19:51:47Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/discussia",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 2,
+      "forks_count": 1,
+      "pushed_at": "2024-07-30T11:10:28Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/docker-dind-awscli",
+      "description": null,
+      "language": "Dockerfile",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2022-07-06T07:53:16Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/docker-github-worker",
+      "description": null,
+      "language": "Dockerfile",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2023-02-16T13:32:40Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/emacs-config",
+      "description": "My personal emacs configuration.",
+      "language": "Shell",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-12-11T15:24:59Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/ExperimentosNumericos",
+      "description": "Experimentos realizados para la asignatura de cálculos numéricos",
+      "language": "Mathematica",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-05-23T17:28:48Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/fake-sudo-privilege-escalation",
+      "description": "a very noob way to gain root access in a unix system working as non privileged users first.",
+      "language": "C",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2017-03-02T19:38:01Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/FiniteDifference1D",
+      "description": "Finite difference method-1D",
+      "language": "Cuda",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:57:47Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/FlashMemEditorUnix",
+      "description": "Proof of concept of ptrace for editing memory region over the air (In particular Adobe Flash Player here)",
+      "language": "C",
+      "stargazers_count": 3,
+      "forks_count": 1,
+      "pushed_at": "2017-03-16T13:43:49Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/fluentdplugins",
+      "description": null,
+      "language": "Dockerfile",
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2024-02-13T09:02:38Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/freefem-jupyter",
+      "description": null,
+      "language": "Jupyter Notebook",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2019-04-29T22:05:10Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/FreeWolf",
+      "description": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-07-12T17:04:17Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/gabilos-easy-haproxy",
+      "description": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-08-03T07:47:40Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/GameOfLife",
+      "description": "Game of life in CUDA",
+      "language": "Cuda",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-03-26T10:56:07Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/GeneralPurposeNumericLibrary",
+      "description": null,
+      "language": "C",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-04-03T11:20:12Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/go-port-scanner",
+      "description": "Easy to use library that scan open ports.",
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2023-09-01T08:43:23Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/gopicnic-dos-browser",
+      "description": "PoC of a way to dos a web browser using int8array and workers!",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-05-21T11:15:57Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/gpuswap",
+      "description": "Swap between CUDA and OpenCL",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:56:11Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/happy-birthday-arduino",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2022-04-23T10:54:53Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/hp-troll-web",
+      "description": "Request a test print opening a link",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-07-26T19:33:11Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/ICP-MS-Reader",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-12-01T19:18:00Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/idevicerestore-gui",
+      "description": "Restore your iDevice without iTunes",
+      "language": "C#",
+      "stargazers_count": 25,
+      "forks_count": 5,
+      "pushed_at": "2016-12-26T19:53:54Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/Jacobi-s-Method-CUDA",
+      "description": null,
+      "language": "Cuda",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-05-11T13:00:21Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/josecarlos.me",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2020-09-21T16:19:32Z",
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/JoseCarlosGarcia95",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-05-25T10:36:41Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/josecarlosme-blog",
+      "description": null,
+      "language": "Astro",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-09-04T14:57:40Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/LocalReverseProxyDetector",
+      "description": "Detect if one user is using a local reverse proxy to connect to your site, avoiding custom pages from an user.",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:56:59Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/math-reflection-dataset",
+      "description": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2024-09-21T14:15:28Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/mathicsjupyternotebook",
+      "description": "This is a Wolfram Mathematica alternative.",
+      "language": "Jupyter Notebook",
+      "stargazers_count": 4,
+      "forks_count": 1,
+      "pushed_at": "2020-11-29T20:05:10Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/mio-tex",
+      "description": null,
+      "language": "TeX",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-01-16T09:57:31Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/mio-tex-beamer",
+      "description": null,
+      "language": "TeX",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-01-17T22:29:36Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/NumericalNewton",
+      "description": "Newton's method implementation without need the explicit derivative of a function.",
+      "language": "C#",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:55:40Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/numerical_experiments",
+      "description": "Repository with numerical experiments used by me for other projects.",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-10-30T17:34:21Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/php2shell-backport-bugfix",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-10-21T15:47:51Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/PlantillaTFG",
+      "description": null,
+      "language": "TeX",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2018-09-25T10:16:38Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/PolyPrime",
+      "description": "Generate a list of polynomial of a given degree that generate at least interestingafter primes.",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-04-03T21:13:51Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/power_app_stats",
+      "description": "Measure power usage by your app.",
+      "language": "C",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-09-04T21:16:53Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/presentaciones",
+      "description": "Presentaciones realizadas en AWS Sevilla",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-11-11T15:57:48Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/PresentacionProgramacionParalelo",
+      "description": "Presentación para explicar qué es la programación en paralelo",
+      "language": "Mathematica",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-05-21T09:24:14Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/PresentacionTFG",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-07-03T21:24:29Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/prometheus-port-exporter",
+      "description": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2023-12-29T10:31:29Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/py-freefem",
+      "description": "Works with FreeFem Python ",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-04-27T14:18:34Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/pycovid",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2020-03-22T16:01:01Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/RandomPwnedJava",
+      "description": "Java random class bypass.",
+      "language": "Java",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-12-26T19:58:44Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/ReallySimpleTexNdBeauty",
+      "description": "Simple and beauty LaTeX",
+      "language": "TeX",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-03-12T07:57:55Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/scientific-fsf",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2022-12-07T21:23:08Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/SecureKeyExchange",
+      "description": "A secure implementation of RSA and Diffie Hellman",
+      "language": "Java",
+      "stargazers_count": 3,
+      "forks_count": 1,
+      "pushed_at": "2016-12-26T19:52:56Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/shsh2_autosaver",
+      "description": "Save automatically all availables SHSH2",
+      "language": "Python",
+      "stargazers_count": 2,
+      "forks_count": 1,
+      "pushed_at": "2017-01-29T23:06:05Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/SlideFramework",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2018-08-07T15:28:31Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/snap2gnome",
+      "description": "Tool written in bash for creating desktop icons for snap apps",
+      "language": "Shell",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2018-10-10T15:51:50Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/sqlray",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 8,
+      "forks_count": 0,
+      "pushed_at": "2025-05-27T07:37:47Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/SSLChecker-Edge-Extension",
+      "description": "This extension check if SSL is working fine.",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2016-09-20T16:43:38Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/supportpal-prom-exporter",
+      "description": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2025-01-03T12:30:22Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/SymbolicCpp",
+      "description": null,
+      "language": "C++",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2020-07-05T16:15:41Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/TelegramPi",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2017-11-04T15:19:41Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/TFG2018",
+      "description": null,
+      "language": "TeX",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2019-06-04T15:37:24Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/tideways-docker",
+      "description": null,
+      "language": "Dockerfile",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2023-04-25T11:15:40Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/VigenereCUDA",
+      "description": "Vigenere algorithm working with CUDA!",
+      "language": "Cuda",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2016-05-16T23:42:36Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/virtualenv-test",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2020-04-11T18:32:46Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/VoucherRaceCondition",
+      "description": "Proof of concept of a race condition for vouchers in a shop",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2017-01-14T12:04:58Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoseCarlosGarcia95/whoisathome",
+      "description": "Check who is connected in your wifi, and report any change through telegram API",
+      "language": "Python",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2017-05-13T15:11:26Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tungstenoapp/Tungsteno",
+      "description": "Tugnsteno is a programming language intended to be 100% compatible with Wolfram Language. It is designed to be lightweight, and easily extensible through modules, and module repositories.",
+      "language": "Python",
+      "stargazers_count": 8,
+      "forks_count": 1,
+      "pushed_at": "2024-11-23T14:37:03Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "valendra-tech/averroes",
+      "description": null,
+      "language": "Rust",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-11-04T12:09:26Z",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "valendra-tech/sherry-0.1-training-recipe",
+      "description": "Training recipe for Sherry 0.1 and controllable reasoning effort.",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-24T13:01:20Z",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

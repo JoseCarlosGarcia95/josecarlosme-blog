@@ -1,54 +1,55 @@
 ---
-import '../styles/global.css';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
 import { SITE } from '../consts';
 
 interface Props {
   title?: string;
   description?: string;
+  view?: string;
+  article?: boolean;
+  image?: string;
+  imageAlt?: string;
 }
 
-const { title = SITE.title, description = SITE.description } = Astro.props;
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const { title = SITE.title, description = SITE.description, view, article } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site);
+const socialImage = new URL(Astro.props.image || '/img/nudo.jpg', Astro.site);
+const imageAlt = Astro.props.image ? Astro.props.imageAlt : 'Nudo de trébol de José Carlos García';
 ---
 
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="canonical" href={canonicalURL} />
-  <meta name="generator" content={Astro.generator} />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={canonicalURL} />
+    <meta name="generator" content={Astro.generator} />
 
-  <title>{title}</title>
-  <meta name="description" content={description} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content={canonicalURL} />
-  <meta property="og:title" content={title} />
-  <meta property="og:description" content={description} />
-  <meta property="og:locale" content="es_ES" />
+    <!-- Open Graph -->
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={SITE.title} />
+    <meta property="og:image" content={socialImage} />
+    {imageAlt && <meta property="og:image:alt" content={imageAlt} />}
 
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content={title} />
-  <meta name="twitter:description" content={description} />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@josegarciaor" />
+    <meta name="twitter:creator" content="@josegarciaor" />
+    <meta name="twitter:image" content={socialImage} />
+    {imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
 
-  <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
-</head>
-<body>
-  <Header />
-  <main>
+    <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
+  </head>
+  <body data-view={view}>
     <slot />
-  </main>
-  <Footer />
-
-  <script>
-    import { initAnimations } from '../scripts/kinetic';
-    initAnimations();
-  </script>
-</body>
+  </body>
 </html>

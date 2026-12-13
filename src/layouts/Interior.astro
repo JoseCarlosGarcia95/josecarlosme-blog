@@ -1,0 +1,28 @@
+---
+import Base from './Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Intro from '../components/Intro.astro';
+import '../styles/global.css';
+
+interface Props {
+  view?: string;
+  heading?: string;
+  subtitle?: string;
+  title: string;
+  description?: string;
+  article?: boolean;
+  image?: string;
+  imageAlt?: string;
+}
+const { view = 'blog', heading, subtitle, ...meta } = Astro.props;
+---
+
+<Base {view} {...meta}>
+  <Header />
+  <main>
+    {heading && <Intro {heading} {subtitle} />}
+    <slot />
+  </main>
+  <Footer />
+</Base>
