@@ -55,7 +55,7 @@ function size() {
   let d = Math.min(devicePixelRatio, 2);
   c.width = w * d;
   c.height = h * d;
-  g.setTransform(d, 0, 0, d, w / 2, h * 0.47);
+  g.setTransform(d, 0, 0, d, c.width / 2, c.height * 0.47);
 }
 const img = new Image();
 img.onload = () => {
@@ -179,6 +179,6 @@ function frame(now) {
   }
 }
 size();
-window.onresize = size;
+new ResizeObserver(size).observe(c);
 select(2);
 requestAnimationFrame(frame);

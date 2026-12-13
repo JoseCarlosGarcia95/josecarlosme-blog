@@ -142,6 +142,9 @@ article a b {
   }
 }
 @media (max-width: 800px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+  }
   nav {
     padding: 21px 0;
     font-size: 13px;
@@ -160,15 +163,19 @@ article a b {
     right: auto;
     width: 100vw;
     margin-left: -6vw;
-    height: clamp(245px, 38svh, 510px);
+    min-height: 160px;
     order: 2;
-    flex-grow: 1;
+    flex: 1 0 160px;
+  }
+  canvas {
+    position: absolute;
+    inset: 0;
   }
   article {
     padding: 18px 0 0;
   }
   h1 {
-    font-size: clamp(56px, 16vw, 100px);
+    font-size: min(16vw, 100px);
     margin: 18px 0;
   }
   p {
@@ -186,5 +193,25 @@ article a b {
   }
   small {
     font-size: 10px;
+  }
+}
+@media (max-width: 800px) and (max-height: 740px) {
+  nav {
+    padding: 12px 0;
+  }
+  article {
+    padding-top: 0;
+  }
+  h1 {
+    margin: 10px 0;
+    font-size: min(15vw, 9svh);
+  }
+  p {
+    font-size: 16px;
+    line-height: 1.35;
+    margin: 10px 0 12px;
+  }
+  .switch {
+    padding: 0 0 6px;
   }
 }
