@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Interior.astro';
+import snapshot from '../data/repos-publicos.json';
+const repos = snapshot.rows.sort((a, b) => b.stargazers_count - a.stargazers_count);
+---
+
+<Base
+  view="proyectos"
+  heading="Proyectos"
+  subtitle="Código y experimentos"
+  title="Proyectos — José Carlos García"
+  description="Mis repositorios de software libre, matemáticas e infraestructura de IA en GitHub."
+>
+  <div class="meta">
+    <span id="count"></span>
+    <span id="stamp" role="status">
+      <a href="https://github.com/JoseCarlosGarcia95?tab=repositories">Ver repositorios en GitHub ↗</a>
+    </span>
+  </div>
+  <div class="tools">
+    <input type="search" id="query" placeholder="Buscar proyectos…" aria-label="Buscar proyectos" />
+    <select id="lang" aria-label="Lenguaje">
+      <option value="">Todos los lenguajes</option>
+    </select>
+    <select id="sort" aria-label="Orden">
+      <option>Más estrellas</option>
+      <option>Última actividad</option>
+      <option>Más forks</option>
+    </select>
+  </div>
+  <div id="results">
+    {repos.map((repo) => (
+      <a href={`https://github.com/${repo.full_name}`} class="project">
+        <small>{repo.language}</small>
+        <h2>{repo.full_name.split('/')[1]} ↗</h2>
+        {repo.description && <p>{repo.description}</p>}
+        <span class="stats">
+          ★ {repo.stargazers_count}　⑂ {repo.forks_count}
+        </span>
+      </a>
+    ))}
+  </div>
+  <button hidden id="more">
+    Mostrar más ↓
+  </button>
+  <script>
+    import '../scripts/projects.js';
+  </script>
+</Base>

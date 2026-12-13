@@ -1,37 +1,89 @@
 ---
-import Base from '../../layouts/Base.astro';
-import WritingList from '../../components/WritingList.astro';
+import Interior from '../../layouts/Interior.astro';
 import { getCollection } from 'astro:content';
 
-const posts = await getCollection('writing', ({ data }) => !data.draft);
-const count = posts.length;
+const posts = (await getCollection('writing', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+const years = posts.map((p) => p.data.date.getUTCFullYear());
+const tags = new Set(posts.flatMap((p) => p.data.tags));
 ---
 
-<Base title={`Writing / № 001—${String(count).padStart(3, '0')} — José Carlos García`}>
-  <section class="section" style="padding-top: 120px;">
-    <div class="container">
-      <div class="section-header">
-        <span class="meta-label accent">Writing / № 001—{String(count).padStart(3, '0')}</span>
-        <h1 class="display writing-heading">All writing<span class="accent">.</span></h1>
+<Interior
+  title="Blog — José Carlos García"
+  description="Artículos de José Carlos García sobre matemáticas, inteligencia artificial, programación e infraestructura."
+  heading="Blog"
+  subtitle="El blog de J. Carlos"
+>
+  <div class="layout">
+    <div>
+      <div class="index">
+        <a href="/writing/" class="active">
+          Entradas
+        </a>
+        <a href="/rss.xml">RSS</a>
+        <output aria-live="polite">{posts.length}</output>
       </div>
-      <WritingList showAll={true} />
+      {posts.map(({ slug, data }) => (
+        <a
+          class="entry"
+          href={`/writing/${slug}/`}
+          data-tags={data.tags.join(' ')}
+          data-search={data.description}
+        >
+          {data.image && <img src={data.image} alt="" loading="lazy" />}
+          <time datetime={data.date.toISOString()}>{data.date.toISOString().slice(0, 10)}</time>
+          <h2>{data.title}</h2>
+          <small>{data.tags.map((tag) => `#${tag}`).join('　')}</small>
+        </a>
+      ))}
     </div>
-  </section>
-</Base>
-
-<style>
-.section-header {
-  padding-bottom: 24px;
-  border-bottom: 1px solid var(--text);
-  margin-bottom: 32px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.writing-heading {
-  font-size: clamp(40px, 8vw, 72px);
-  font-weight: 700;
-  letter-spacing: -0.04em;
-}
-</style>
+    <aside id="filters" hidden>
+      <input type="search" aria-label="Buscar en el blog" placeholder="Buscar en el blog…" />
+      <h3>Archivo</h3>
+      <div id="years">
+        {Array.from(new Set(years), (year) => (
+          <button data-year={year}>
+            {year} ({years.filter((y) => y === year).length})
+          </button>
+        ))}
+      </div>
+      <hr />
+      <h3>Etiquetas</h3>
+      <div id="tags">
+        {Array.from(tags, (tag) => (
+          <button data-tag={tag}>#{tag}</button>
+        ))}
+      </div>
+    </aside>
+  </div>
+</Interior>
+<script>
+  const filters = document.querySelector<HTMLElement>('#filters')!;
+  const search = filters.querySelector('input')!;
+  const entries = document.querySelectorAll<HTMLElement>('.entry');
+  const count = document.querySelector('output')!;
+  function filter() {
+    const text = search.value.trim().toLowerCase();
+    let visible = 0;
+    for (const entry of entries) {
+      const { tags, search: description } = entry.dataset;
+      const match = text.startsWith('#')
+        ? tags?.toLowerCase().split(' ').includes(text.slice(1))
+        : `${entry.textContent} ${description}`.toLowerCase().includes(text);
+      entry.hidden = !match;
+      if (match) visible++;
+    }
+    count.value = visible ? String(visible) : 'Sin resultados';
+  }
+  filters.hidden = false;
+  search.addEventListener('input', filter);
+  filters.querySelectorAll('button').forEach(
+    (button) =>
+      (button.onclick = () => {
+        search.value = button.dataset.year || `#${button.dataset.tag}`;
+        filter();
+        document.querySelector('.index')?.scrollIntoView();
+      }),
+  );
+</script>

@@ -1,0 +1,17 @@
+---
+const { heading, subtitle } = Astro.props;
+---
+
+<div class="intro">
+  <div>
+    <small>✳　{subtitle}</small>
+    <h1>
+      {heading}
+      <b>.</b>
+    </h1>
+  </div>
+  <canvas width="640" height="540" aria-hidden="true"></canvas>
+</div>
+<script>
+  import '../scripts/illustration.js';
+</script>
